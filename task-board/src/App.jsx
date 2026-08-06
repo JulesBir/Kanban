@@ -1,10 +1,9 @@
 import { useState } from 'react';
-
 import './App.css';
 
-function HelloWorld() {
+function Message() {
   return (
-    <h1>What will we get done today?</h1>
+    <h1 id="welcomeMessage">What will we get done today?</h1>
   );
 }
 function Board() {
@@ -17,13 +16,13 @@ function Board() {
 
 function AddButton() {
   return (
-    <button>+</button>
+    <button className="addButton" >+</button>
   );
 }
 
 function ToDo() {
   return (
-    <div className="toDo">
+    <div className="column">
       <h1 className="banner"> To Do <AddButton /></h1>
     </div>
   );
@@ -31,7 +30,7 @@ function ToDo() {
 
 function InProgress() {
   return (
-    <div className="inProgress">
+    <div className="column">
       <h1 className="banner"> In Progress <AddButton /></h1>
     </div>
   );
@@ -39,7 +38,7 @@ function InProgress() {
 
 function InReview() {
   return (
-    <div className="inReview">
+    <div className="column">
       <h1 className="banner"> In Review <AddButton /></h1>
     </div>
   );    
@@ -47,8 +46,17 @@ function InReview() {
 
 function Done() {
   return (
-    <div className="done">
+    <div className="column">
       <h1 className="banner"> Done <AddButton /></h1>
+    </div>
+  );
+}
+
+function Search() {
+  return (
+    <div className="searchBar">
+      <input type="text" name="search" placeholder="Search a task"/>
+      <button className="searchButton">&#x1F50D;</button>
     </div>
   );
 }
@@ -56,11 +64,14 @@ function Done() {
 export default function TaskBoard() {
   return (
     <div>
-      <HelloWorld />
-      <ToDo />
-      <InProgress />
-      <InReview />
-      <Done /> 
+      <Message />
+      <div>
+        <Search />
+        <ToDo />
+        <InProgress />
+        <InReview />
+        <Done /> 
+      </div>
     </div>
   );
 }
