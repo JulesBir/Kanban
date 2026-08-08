@@ -1,22 +1,24 @@
 import { useState } from 'react';
 import './App.css';
+import './calender.jsx'
+import Form from './taskForm.jsx'
+import TaskForm from './taskForm.jsx';
+import Calender from './calender.jsx';
 
 function Message() {
   return (
     <h1 id="welcomeMessage">What will we get done today?</h1>
   );
 }
-function Board() {
-  return (
-    <div className="board">
-      <h1 id="message"> What are we getting done today? </h1>
-    </div>
-  );
-}
 
 function AddButton() {
+  const [buttonPopup, setButtonPopup] = useState(false);
+
   return (
-    <button className="addButton" >+</button>
+    <>
+      <button className="addButton" onClick={() => setButtonPopup(true)}>+</button>
+      <TaskForm trigger={buttonPopup} setTrigger={setButtonPopup} />
+    </>
   );
 }
 

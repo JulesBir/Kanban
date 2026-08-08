@@ -1,4 +1,7 @@
 body {
-    background-image: linear-gradient(to bottom,#e1edff,#fbfcff);
-    display: flex;
+    background-image: linear-gradient(to bottom,#fbfcff, #3a82ee);
+    font-family: 'Courier New', Courier, monospace;
+    background-color: white;
+    
+  
 }
