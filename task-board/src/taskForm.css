@@ -13,22 +13,27 @@
 }
 
 .taskForm-inner {
-    position: relative;
     padding: 32px;
-    width: 45%;
-    max-width: 640px;
-    height: 60%;
+    width: 75%;
+    max-width: 400px;
+    height: 63%;
     background-color: #fff;
     border-radius: 7px;
+}
+
+.taskForm-inner input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
 }
 
 
 .closeButton {
     color: #000;
+    background-color: transparent;
     font-size: 20px;
     float: right;
     border-radius: 50%;
-    background-color: transparent;
     border: none;
 }
 
@@ -48,6 +53,36 @@
   box-shadow: 0px 1px 2px #000;
 }
 
-.taskForm input {
-    margin: 10px;
+.submitButton {
+    color: #000;
+    background-color: transparent;
+    font-size: 18px;
+    float: right;
+    padding: 7px;
+    border: none;
+    background-color: #009502;
+    color: #fff;
 }
+
+.submitButton:hover {
+    color: #fff;
+    background-color: #01bb04;
+    border: none;
+    cursor: pointer; /* NEW TO ME: CHANGES THE CURSOR TO THE LITTLE HAND */
+    box-shadow: 0px 2px 4px #000;
+    border: none;
+}
+
+.submitButton:active {
+    cursor: pointer;
+    box-shadow: 0px 1px 2px #000;
+}
+
+.taskForm-inner select {
+    margin-left: 30px;
+    height: 35px;
+    width: 293px;
+    font-size: 20px;
+}
+
+

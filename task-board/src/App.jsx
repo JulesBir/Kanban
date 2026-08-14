@@ -1,9 +1,18 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
+import { supabase } from './supabase-client';
 import './App.css';
 import './calender.jsx'
 import Form from './taskForm.jsx'
 import TaskForm from './taskForm.jsx';
 import Calender from './calender.jsx';
+
+function TopBanner() {
+  return (
+    <div className="header">
+      <h1>KANTAMA</h1>
+    </div>
+  );
+}
 
 function Message() {
   return (
@@ -63,9 +72,12 @@ function Search() {
   );
 }
 
+
+
 export default function TaskBoard() {
   return (
     <div>
+      <TopBanner/>
       <Message />
       <div>
         <Search />
